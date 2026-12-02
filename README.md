@@ -1,2 +1,2 @@
 # dcx_customblips
-Script used to show custom blips on FiveM map.
+Script for FiveM server used to show custom blips on the map.
